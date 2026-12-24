@@ -52,6 +52,21 @@ final class scss_test extends \advanced_testcase {
     }
 
     /**
+     * In the dark colour mode the login page's left half is varnished like the rest of the page.
+     */
+    public function test_login_wood_is_dark_in_dark_mode(): void {
+        $this->resetAfterTest();
+
+        $css = \core\output\theme_config::load('reclaimedwood')->get_css_content_debug('scss', null, null);
+
+        $selector = 'html\[data-bs-theme="?dark"?\] body\.pagelayout-login #page \.login-layout-left';
+        $this->assertMatchesRegularExpression(
+            '~' . $selector . '\s*\{[^}]*background-image:\s*linear-gradient\([^}]*/wood/background"~',
+            $css
+        );
+    }
+
+    /**
      * The main SCSS wraps Boost's preset in this theme's own files.
      */
     public function test_main_scss_wraps_boost_preset(): void {

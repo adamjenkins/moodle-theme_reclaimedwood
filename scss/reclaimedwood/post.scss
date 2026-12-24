@@ -529,12 +529,23 @@ html body.pagelayout-login #page .login-layout-left {
     }
 }
 
+// Varnished in the dark colour mode. The attribute is on the html element, which the selector above already names,
+// so this is a rule of its own instead of a parent selector.
+html[data-bs-theme="dark"] body.pagelayout-login #page .login-layout-left {
+    background-color: #1e1006;
+    background-image: linear-gradient($rw-dark-veil-page, $rw-dark-veil-page), url("[[pix:theme|wood/background]]");
+}
+
 .login-layout-left-content {
     @include rw-panel("gradient2", #f7f1ca);
     color: $rw-ink;
 
     blockquote {
         border-left-color: $rw-ink;
+
+        [data-bs-theme="dark"] & {
+            border-left-color: $rw-dark-ink;
+        }
     }
 }
 

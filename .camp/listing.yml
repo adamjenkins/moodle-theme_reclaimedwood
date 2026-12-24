@@ -1,0 +1,16 @@
+# camp listing manifest: descriptive content for the plugin's page.
+# camp ingests this file at each tagged release.
+# Schema: https://camp-registry.org/schema/listing.schema.json
+name: theme_reclaimedwood
+summary: 'A Boost child theme for Moodle 5.3 that brings back the plywood look of the Moodle 1.9 Wood theme.'
+description: |
+  Reuses the original Moodle 1.9 Wood images: a wood-grain page, planks for the
+  navbar and headers, pale panels for content and blocks, and the sliding-door
+  tabs, with the 1.9 colours, fonts and default user picture. When Moodle's dark
+  colour mode is used, the wood is varnished dark; the tabs keep their light
+  wood.
+
+  Wood was made by Eloy Lafuente (stronk7) in 2005. The idea of wood panels over
+  a full-page wood background comes from Julian Ridden's version for Moodle 2.5.
+labels:
+  - fully-free

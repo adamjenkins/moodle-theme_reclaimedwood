@@ -13,7 +13,7 @@ It stays faithful to the original:
   course sections, cards, activity descriptions and grade tables.
 - **The 1.9 default user picture:** the yellow smiley with sunglasses for every user who has no picture.
 - **Dark colour mode.** Moodle 5.3 can switch Boost-based themes to dark (Boost's settings); the wood is then
-  varnished dark and the text turns light, so the theme still reads in that mode.
+  varnished dark and the text turns light, so the theme still reads in that mode. The tabs keep their light wood.
 
 ## Requirements
 

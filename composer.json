@@ -1,0 +1,18 @@
+{
+    "name": "adamjenkins/moodle-theme_reclaimedwood",
+    "description": "A Boost child theme for Moodle 5.3 that brings back the plywood look of the Moodle 1.9 Wood theme",
+    "type": "moodle-theme",
+    "homepage": "https://github.com/adamjenkins/moodle-theme_reclaimedwood",
+    "support": {
+        "issues": "https://github.com/adamjenkins/moodle-theme_reclaimedwood/issues",
+        "source": "https://github.com/adamjenkins/moodle-theme_reclaimedwood"
+    },
+    "require": {
+        "moodle/moodle": ">=5.3 <5.4",
+        "moodle/composer-installer": "^1.0"
+    },
+    "extra": {
+        "installer-name": "reclaimedwood"
+    },
+    "license": "GPL-3.0-or-later"
+}
